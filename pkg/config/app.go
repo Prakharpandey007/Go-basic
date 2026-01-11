@@ -13,7 +13,7 @@ var db *gorm.DB
 func Connect() {
 	// Get database configuration from environment variables with defaults
 	dbUser := getEnv("DB_USER", "root")
-	dbPassword := getEnv("DB_PASSWORD", "mysql@12345")
+	dbPassword := getEnv("DB_PASSWORD", "")
 	dbHost := getEnv("DB_HOST", "127.0.0.1")
 	dbPort := getEnv("DB_PORT", "3306")
 	dbName := getEnv("DB_NAME", "simplerest")
